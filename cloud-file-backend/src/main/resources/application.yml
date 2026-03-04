@@ -5,7 +5,7 @@ spring:
   datasource:
     url: jdbc:mysql://localhost:3306/cloud_file_db?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=GMT%2B8
     username: root        # 修改为你的MySQL用户名
-    password: 738923      # 修改为你的MySQL密码
+    password: 123456      # 修改为你的MySQL密码
     driver-class-name: com.mysql.cj.jdbc.Driver # 补充MySQL驱动类（避免Spring Boot自动识别失败）
     hikari:
       # 核心：扩大连接池大小（根据服务器CPU/内存调整，建议10-20）
@@ -34,8 +34,8 @@ spring:
   mail:
     host: smtp.qq.com  # QQ邮箱SMTP服务器
     port: 587
-    username: 3306870483@qq.com  # 你的QQ邮箱
-    password: dytkrmdgldvhchaj  # QQ邮箱应用专用密码（需确保正确）
+    username: abc@qq.com  # 你的QQ邮箱
+    password: abcd  # QQ邮箱应用专用密码（需确保正确）
     properties:
       mail:
         smtp:
@@ -71,29 +71,20 @@ file:
 # 服务器配置（顶格，和spring同级）
 server:
   port: 8080
-  base-url: https://video.u355819.nyat.app:52714  # 自定义配置，确保地址可访问
+  base-url: https://demo.com  # 自定义配置，确保地址可访问
 
 # 支付宝配置（顶格，和server同级）
 alipay:
-  app-id: 9021000159647218  # 替换为你的沙箱APPID（示例值，需改）
-  merchant-private-key: MIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCbQ5qsRxGLZ9F/Gf6mhlkriZlhN0OOOq7y1Lxa5wuUtnE/VPq9CnImAeCBCxQjZt6VO1cZAMgs4HJvKJe/uvfD8BTuMwkpjdFyMspNS7LO+f8TJlilg346M5Fw3ckTvLNPm2espGMy/1UzreKAY8hqFltKqTbcIk8qLlCAunffuVvhDAxSU4zArLBRpzo6wa1nr6pI3ImS/auxGNdRZphhzDukMxz0L1TkilnVb3sPcR+g+dXfXSDAyh5BFzmNLFQHJlBOfXerIu0YRCA5uTDVj7+iERCEIXf5dEMLEJwWx57Ug29ZTYpKHQ0uzpiNSSTohdmYoBEQCBhSRLUZVFsTAgMBAAECggEAEmkKvyDSMMCHs9WGP4KwshvnxwJBjWzh78NP7kt1MRYNCaBu9tl1PZJ9Z2/D3IrHG9Tkd/+CvOeESi/7Bm4KEP63zKLalEXPrwXcvRubwTUdjMzAOCgGYKpatZJm1GNMs8TOn0cCyDpEhRM6R1UNn561Bn5YFfQvhOXm/8yciDeG/SvnROseAaQ/lOSvRNJo+AJiIv9Tsh4vRg3VpnHhuPr7M7kI37dhrBG91PSFHLOKyj/Q8J2VE8Z6LvmQOZ7yRuzgLtXucHUfykYNI+suYuYsIqJ3oPHUBS1YgwGv5AoGtOHfDW46F0OwxfRzIctAx6AK8Qp0Fhhk+tLv6DPEqQKBgQD47XUmVTxv1EY5hF4WtzebR78uXnl9p4sNbEUWU5nLOVP2PyX9oLsGY9XwWayrUm3QE1mWAXxnAfOAfyIriJmnShHOLQJi8MxQvd5FWMcmvFUE71c+tnSy/+RdeUtNo7fRAZVpl06oD55Xe03FU1InV18GkOairmO13nizqOXKhwKBgQCfrOW3acGpTS2puiMVj++9Ya6X3yNYTMPonQMR23S00VhowJeP5oDgyajrDufewMeigrOt+x0vovu2Ht1lJWDmuPULUJ5SJ1xu+j4URDEuXbuAl9MUAVjuQJM795+4zGfm5YYGC1m5KlPAOMASojd5VnxsrG0hik+WO0T7LOjSFQKBgQDyB6eVGuEFdmbFO89j1MbLQwo+4nrL0uBfr7rIx4ZMUzQwxBuDLAlMYDu+UuKRPTcqTfYX5N/5I6uHb5VgsJN9VYZUaezdGHX/t2xrDrOsFQexIak5f5ueAzIeNHYkSh/KpviITyaaP31cX7YxOx8ww0HQl4i3+klWprXDMWAj9wKBgBWNctxU7Az8G+PC+iVY7lUzsCtTtSOgCPmG5/krFA+sCjDpfguwY0j0L1a7BlUs1EV9Ot+K+5+Ick1c0Slr6C58XKcQVK5mHbXlFSgLJFBL2pk65QTYQba3BKidffOls4iZBoQeWBgEPJW/kz1wo+g+4kCQ7ZIPZzqx+Vel8i8ZAoGAHqXyLl0/0cpfnaYmsrCkZ4/9sT9lH9WbvdKdJ+Th0Oe2WtwOoRQxGWWQXYAOnJ0cfd9tUuQOPppBEIVUg1stl/oEBtynVsU7dMPfslDIHqeiv6ij0Uy4WZ1ca/HUACztOojepEJYlPClSn/1RMs+nVh9bxFSD6Xrg6hmtZKjX7w=  # 替换为你的商户私钥（完整字符串）
-  alipay-public-key: MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAqRAdfaJcAEe/f1kaMYyhn7qXs7FrVB5Qu2lpDQIyNnjmpsn40viIW4iyTlpMZuhasjwIHn5CiWtpS1Gj1PO4zwPkrRsTu2AgPItnDESze6DVn21BjZj2rZ9mxf/SaENQYAZpnsAMzM7T4NPvIF1ePQcIV/IKiLKjrAxSqE2BidzsotdJ2IMoU9q9+/lsctpr+xcE0kFaiPlA1YLRGM7UBV1oTbvySJvMRrC6faG4k3Qn7XX0dCWmNizD9PALxTBSLfINFosjsesTOBqNAAGTiNnndG5eP124UuYvoHCWR9IGX+Xq9nSP7HyBN6JDpAN/HJ5gTmaneQP15tHrok5juwIDAQAB
+  app-id: 1234567890  # 替换为你的沙箱APPID（示例值，需改）
+  merchant-private-key: abcd  # 替换为你的商户私钥（完整字符串）
+  alipay-public-key:abcd  # 替换为你的商户公钥（完整字符串）
   gateway-url: https://openapi-sandbox.dl.alipaydev.com/gateway.do  # 沙箱网关，无需改
-  return-url: https://video.u355819.nyat.app:52714/api/alipay/notify  # 支付成功前端跳转地址（本地测试）
-  notify-url: https://video.u355819.nyat.app:52714/api/payment/callback/alipay  # 替换为你的公网回调地址
+  return-url: https://demo.com/api/alipay/notify  # 支付成功前端跳转地址（本地测试）
+  notify-url: https://demo.com/api/payment/callback/alipay  # 替换为你的公网回调地址
   sign-type: RSA2
   charset: utf-8
   format: json
 
-# 微信支付配置
-wechat:
-  app-id: your_wechat_app_id
-  mch-id: your_wechat_mch_id
-  api-key: your_wechat_api_key
-  apiv3-key: your_wechat_apiv3_key
-  serial-no: your_certificate_serial_no
-  private-key-path: classpath:certs/wechat_private_key.pem
-  notify-url: https://video.u355819.nyat.app:52714/api/payment/callback/wechat
 
 # 日志配置
 logging:
@@ -110,14 +101,13 @@ logging:
     max-size: 10MB
     max-history: 30
 
-# 你的原有Redis配置（保留不动）
+# Redis配置
 redis:
   host: 127.0.0.1
   port: 6379
   database: 0
   timeout: 5000ms
 
-# application.yml
 media:
   # 转码文件存储路径
   transcode-path: /data/transcoded
@@ -177,4 +167,5 @@ media:
       label: "原音质"
       bitrate: ""
       sample-rate: 0
+
       priority: 3
